@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Raport Cyberbezpieczeństwa — 2026-11-30</title>
+  <title>Raport Cyberbezpieczeństwa — 2026-12-01</title>
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -118,7 +118,7 @@
   <div class="container">
     <div class="hero">
       <h2>🛡️ Raport Cyberbezpieczeństwa</h2>
-      <p class="sub">Dane z RSS i API | 2026-11-30</p>
+      <p class="sub">Dane z RSS i API | 2026-12-01</p>
 
       <div class="controls">
         <label class="chip"><input type="checkbox" id="filterHigh" checked> High</label>
@@ -136,9 +136,9 @@
       </div>
 
       <div class="stats">
-        <div class="card"><div class="kpi-num"><a href="#incidents">46</a></div><div class="kpi-label">Incydenty</div></div>
+        <div class="card"><div class="kpi-num"><a href="#incidents">45</a></div><div class="kpi-label">Incydenty</div></div>
         <div class="card"><div class="kpi-num"><a href="#threats">10</a></div><div class="kpi-label">Zagrożenia</div></div>
-        <div class="card"><div class="kpi-num"><a href="#vulnerabilities">328</a></div><div class="kpi-label">Luki</div></div>
+        <div class="card"><div class="kpi-num"><a href="#vulnerabilities">329</a></div><div class="kpi-label">Luki</div></div>
         <div class="card"><div class="kpi-num"><a href="#top">384</a></div><div class="kpi-label">Łącznie</div></div>
       </div>
     </div>
@@ -146,7 +146,7 @@
     <div class="divider"></div>
 
     <div class="section" id="incidents">
-      <h3>🚨 Incydenty Bezpieczeństwa (46)</h3>
+      <h3>🚨 Incydenty Bezpieczeństwa (45)</h3>
       <div class="news-grid" data-grid="incidents">
 <div class="card news-item incident" data-sev="none" data-date="2026-11-25" data-cvss="-1">
   <div class="news-title">The Great Escape: Tradecraft insights from an agentic swarm</div>
@@ -240,15 +240,6 @@ The post 6 security settings every GitHub maintainer should enable this week app
 testing platforms: Aikido’s Attack AI Pentest and XBOW’s Lightspeed in order to evaluate their abilities to properly identify vulnerabilities in modern web applications. This included manually validating all findings ...</div>
   <a href="https://blog.doyensec.com/2026/05/27/aikido-xbow.html" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item incident" data-sev="none" data-date="2026-05-19" data-cvss="-1">
-  <div class="news-title">When Filenames Become Attack Surfaces: Weaponizing NASA's CFITSIO Extended Filename Syntax</div>
-  <div class="news-meta">
-    <span class="badge">Doyensec</span>
-    <span>2026-05-19T00:00:00+02:00</span>
-  </div>
-  <div class="news-summary">This research was recently presented at BSides Luxembourg 2026. This blogpost documents our findings presented during the talk. The BSides slides are posted here. Today, we’re also releasing the Docker-based playground utilized for the demos so anyone interested can reproduce the findings locally: d...</div>
-  <a href="https://blog.doyensec.com/2026/05/19/cfitsio-weaponized-filenames.html" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
 <div class="card news-item incident" data-sev="none" data-date="2026-05-01" data-cvss="-1">
   <div class="news-title">Discovering Vulnerabilities in Enterprise Audiovisual Hardware</div>
   <div class="news-meta">
@@ -329,6 +320,15 @@ testing platforms: Aikido’s Attack AI Pentest and XBOW’s Lightspeed in order
   </div>
   <div class="news-summary">The `HttpUtils#getURLConnection` function of apache/calcite before commit 43eeafc disabled hostname verification and used an insecure `TrustManager` for HTTPS connections making clients vulnerable to a machine-in-the-middle attack (MiTM).</div>
   <a href="https://intrigus.org/advisories/2023/11/27/ISL-2020-005-apache-calcite/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item incident" data-sev="none" data-date="2023-11-27" data-cvss="-1">
+  <div class="news-title">ISL-2020-006: Missing Hostname Verification and Insecure TrustManager in apache/fineract</div>
+  <div class="news-meta">
+    <span class="badge">Intrigus</span>
+    <span>2023-11-27 00:00</span>
+  </div>
+  <div class="news-summary">apache/fineract before commit e054a6f disabled hostname verification and used an insecure `TrustManager` for HTTPS connections making clients vulnerable to a machine-in-the-middle attack (MiTM).</div>
+  <a href="https://intrigus.org/advisories/2023/11/27/ISL-2020-006-apache-fineract/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
       </div>
       <a href="#top" class="back-top">⬆ Powrót na górę</a>
@@ -438,7 +438,7 @@ Along similar lines, Sysdig recently published a blog on JADEPUFFER, which it as
     <div class="divider"></div>
 
     <div class="section" id="vulnerabilities">
-      <h3>🔓 Wykryte Luki (328)</h3>
+      <h3>🔓 Wykryte Luki (329)</h3>
       <div class="news-grid" data-grid="vulnerabilities">
 <div class="card news-item vulnerability" data-sev="low" data-date="2026-12-01" data-cvss="-1.0">
   <div class="news-title">PatchIsland: Orchestration of LLM Agents for Continuous Vulnerability Repair (to appear)</div>
@@ -448,6 +448,44 @@ Along similar lines, Sysdig recently published a blog on JADEPUFFER, which it as
   </div>
   <div class="news-summary"></div>
   <a href="https://hacking.kaist.ac.kr/publication/kim-patchisland/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-30" data-cvss="-1.0">
+  <div class="news-title">Preinstalled but Not Safe. OnePlus OEM App Session Takeover Vulnerability</div>
+  <div class="news-meta">
+    <span class="badge">Doyensec</span>
+    <span>2026-11-30T00:00:00+01:00</span>
+  </div>
+  <div class="news-summary">Incipit
+Bug bounty initiatives can be a useful tool for companies to source security research focused on their products and get ahead of attackers. From a security researcher’s perspective, it’s a great way to gain experience and contribute to the overall security of the Internet and the products we...</div>
+  <a href="https://blog.doyensec.com/2026/11/30/oneplus-session-takeover.html" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-30" data-cvss="-1.0">
+  <div class="news-title">Private vulnerability reporting is reshaping open source security on GitHub</div>
+  <div class="news-meta">
+    <span class="badge">Github Security Lab</span>
+    <span>2026-11-30 16:00</span>
+  </div>
+  <div class="news-summary">More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.
+The post Private vulnerability reporting is reshaping open source security on G...</div>
+  <a href="https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-30" data-cvss="-1.0">
+  <div class="news-title">The bug bounty website that tried to hack me</div>
+  <div class="news-meta">
+    <span class="badge">Portswigger</span>
+    <span>2026-11-30 15:41</span>
+  </div>
+  <div class="news-summary">They say there's a first time for everything - I've been hacking websites under bug bounty programs since 2008 and I believe today is the first time one tried to hack me back! While reviewing discover</div>
+  <a href="https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-30" data-cvss="-1.0">
+  <div class="news-title">30th November – Threat Intelligence Report</div>
+  <div class="news-meta">
+    <span class="badge">Checkpoint Research</span>
+    <span>2026-11-30 14:54</span>
+  </div>
+  <div class="news-summary">For the latest discoveries in cyber research for the week of 30th November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The US Air Force’s computing platform has been breached by attackers who reportedly exploited an undisclosed software vulnerability. The incident dis...</div>
+  <a href="https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
 <div class="card news-item vulnerability" data-sev="low" data-date="2026-11-25" data-cvss="-1.0">
   <div class="news-title">Analyzing a SOCKS connection close bug in chisel and revsocks</div>
@@ -486,175 +524,137 @@ Qualification
   <div class="news-summary">Key Points Introduction Check Point Research is tracking a previously undocumented Iran-nexus threat group who we named Volant Manticore. What started in July 2026 as a single backdoor delivered to a Cyprus-based airline through a fake CV has since expanded into a broader cluster of activity that we...</div>
   <a href="https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-23" data-cvss="-1.0">
-  <div class="news-title">VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?</div>
-  <div class="news-meta">
-    <span class="badge">Project Zero</span>
-    <span>2026-11-23 08:00</span>
-  </div>
-  <div class="news-summary">Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was design...</div>
-  <a href="https://projectzero.google/2026/11/virtualbox-process-hardening.html" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-23" data-cvss="-1.0">
-  <div class="news-title">Hangzhou Hikvision Digital Technology Co., Ltd. EZVIZ CS-C6N MQTT authentication bypass vulnerability</div>
-  <div class="news-meta">
-    <span class="badge">Talos Reports</span>
-    <span>2026-11-23 00:00</span>
-  </div>
-  <div class="news-summary"></div>
-  <a href="https://talosintelligence.com/vulnerability_reports/TALOS-2026-2451" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-23" data-cvss="-1.0">
-  <div class="news-title">Hangzhou Hikvision Digital Technology Co., Ltd. EZVIZ CS-C6N cloud snapshot improper certificate validation vulnerability</div>
-  <div class="news-meta">
-    <span class="badge">Talos Reports</span>
-    <span>2026-11-23 00:00</span>
-  </div>
-  <div class="news-summary"></div>
-  <a href="https://talosintelligence.com/vulnerability_reports/TALOS-2026-2452" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-23" data-cvss="-1.0">
-  <div class="news-title">CVE-2026-115232 - N/A (N/A)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-24" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-120932 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-11-23</span>
+    <span>2026-11-24</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-115232 | CVSS: N/A | Severity: N/A</div>
-  <div class="news-summary">In iceoryx2 versions from 0.6.0 to 0.10.0, The C API getters that copy a service's hash into a caller-provided buffer (e.g. iox2_port_factory_pub_sub_service_hash and its other messaging protocol counterparts) write one byte past the end of the caller's buffer when `buffer_len` is less or equal to 4...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115232" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-120932 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">A format string vulnerability has been reported in the Internal Backup of ADM. User-controlled input from the source_folders parameter is passed by internalbackup.cgi to a shared string-copy routine in libbackup.so.0.0 and used directly as the format-string argument to snprintf() without correspondi...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120932" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-11-23" data-cvss="6.8">
-  <div class="news-title">CVE-2026-118887 - MEDIUM (6.8)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-24" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-120951 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-11-23</span>
+    <span>2026-11-24</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-118887 | CVSS: 6.8 | Severity: MEDIUM</div>
-  <div class="news-summary">ZTE Z80 Ultra is affected by an unauthorized access vulnerability. Successful exploitation of this vulnerability could result in an impact on integrity.</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-118887" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-120951 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">An externally-controlled format string vulnerability exists in the authenticated upload_wireguard action of settings/vpnupload.cgi in the ADM. The CGI takes an attacker-controlled WireGuard profile name, inserts it into a JSON object, serializes it, and passes the resulting formatted string directly...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120951" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-11-23" data-cvss="9.8">
-  <div class="news-title">CVE-2026-120382 - CRITICAL (9.8)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-24" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-134893 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-11-23</span>
+    <span>2026-11-24</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-120382 | CVSS: 9.8 | Severity: CRITICAL</div>
-  <div class="news-summary">An improper neutralization of argument delimiters in a command vulnerability in the OAuth API in Synology DiskStation Manager (DSM) before 7.1.1-42962-10, 7.2.1-69057-14, 7.2.2-72806-11, 7.3.2-86009-6, and 7.4.1-90080-2 allows remote attackers to read or write arbitrary files and conduct denial-of-s...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120382" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-134893 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">An externally controlled format string vulnerability in the Snapshot CGI components of ADM allows an authenticated administrator to cause repeatable premature termination of affected privileged CGI requests by supplying crafted input.
+Affected products and versions include: from ADM 4.1.0 through AD...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-134893" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-23" data-cvss="-1.0">
-  <div class="news-title">CVE-2026-121456 - N/A (N/A)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-24" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-105428 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-11-23</span>
+    <span>2026-11-24</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-121456 | CVSS: N/A | Severity: N/A</div>
-  <div class="news-summary">A privilege escalation vulnerability in the Axivion Suite ApiToken permission restriction for OIDC and SAML users of the Axivion Dashboard. 
-When a user creates an ApiToken with a restricted token type (for example, IDE plugin or Continuous Integration), some of that user’s permissions should be rem...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-121456" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-105428 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">Binding to an unrestricted IP address in the netstack SOCKS5 proxy of the NetBird client (client/iface/netstack) in NetBird versions before 0.74.7 allows an unauthenticated attacker on the same network as the client to relay traffic through the client into its NetBird overlay network. When the clien...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105428" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-23" data-cvss="3.5">
-  <div class="news-title">CVE-2026-134881 - LOW (3.5)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-24" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-105430 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-11-23</span>
+    <span>2026-11-24</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-134881 | CVSS: 3.5 | Severity: LOW</div>
-  <div class="news-summary">A security flaw has been discovered in HuLaSpark HuLa up to 3.0.9. This vulnerability affects the function showMsg of the file luohuo-cloud/luohuo-im/luohuo-im-biz/src/main/java/com/luohuo/flex/im/core/chat/service/strategy/msg/RecallMsgHandler.java of the component Recall Message Notification. The ...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-134881" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-105430 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">Deserialization of untrusted data in the relay server handshake of NetBird versions 0.29.0 through 0.74.7 allows an unauthenticated remote attacker to reach the Go encoding/gob decoder with attacker-supplied bytes before any credential is checked, which can lead to denial of service of the relay ser...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105430" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-11-23" data-cvss="7.0">
-  <div class="news-title">CVE-2026-134935 - HIGH (7.0)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-24" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-105431 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-11-23</span>
+    <span>2026-11-24</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-134935 | CVSS: 7.0 | Severity: HIGH</div>
-  <div class="news-summary">The dell-xps-touchpad-haptics package before 1.0.0-4 for Omarchy allows local users to change ownership of a root-owned file by making their own .config/omarchy/dell-haptic.conf file a symlink to that target file.</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-134935" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-105431 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">A protection mechanism failure in the userspace firewall of the NetBird client (client/firewall/uspfilter) in NetBird versions 0.55.0 through 0.74.6 allows an attacker who controls an enrolled peer to bypass the access control rules of another peer by sending IP-fragmented packets. The packet filter...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105431" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-11-23" data-cvss="9.9">
-  <div class="news-title">CVE-2026-115873 - CRITICAL (9.9)</div>
+<div class="card news-item vulnerability" data-sev="medium" data-date="2026-11-24" data-cvss="5.3">
+  <div class="news-title">CVE-2026-10084 - MEDIUM (5.3)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-11-23</span>
+    <span>2026-11-24</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-115873 | CVSS: 9.9 | Severity: CRITICAL</div>
-  <div class="news-summary">A remote attacker must authenticate with Read Only (GroupRead) access to at least one Worker Group and reach the Leader API. A crafted expression can exploit the nested compiler to bypass expression restrictions and execute code with the Leader service account's permissions.</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115873" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-10084 | CVSS: 5.3 | Severity: MEDIUM</div>
+  <div class="news-summary">An unauthenticated attacker can send an unsigned SAML single logout request to force users to log out of Grafana Enterprise instances configured for SAML single logout (improper signature verification).</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-10084" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-11-23" data-cvss="9.8">
-  <div class="news-title">CVE-2026-115899 - CRITICAL (9.8)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-24" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-120934 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-11-23</span>
+    <span>2026-11-24</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-115899 | CVSS: 9.8 | Severity: CRITICAL</div>
-  <div class="news-summary">An attacker must control pagination data returned by an upstream API or service queried by an existing REST Collector. The Collector must use affected response-based pagination and process the crafted data during a job run. Successful exploitation executes code with the Worker service account's perm...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115899" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-120934 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">An External Control of File Name or Path (Argument Injection) vulnerability in the settings/notification.cgi component of ADM allows authenticated remote administrators to create or truncate arbitrary files with root privileges via crafted request parameters. An authenticated administrator can trunc...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120934" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-11-23" data-cvss="8.8">
-  <div class="news-title">CVE-2026-115900 - HIGH (8.8)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-24" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-120935 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-11-23</span>
+    <span>2026-11-24</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-115900 | CVSS: 8.8 | Severity: HIGH</div>
-  <div class="news-summary">An attacker must possess a valid Worker distribution credential, reach the Leader distribution listener, and send crafted authenticated Worker heartbeats. Where mTLS client authentication is enforced, an accepted client certificate and its private key are also required. Successful exploitation bypas...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115900" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-120935 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">An argument injection vulnerability exists in the settings/vpn.cgi endpoint in the ADM. When processing a WireGuard profile, the internal command parser removes quotes and performs a quote-agnostic scan on arguments without properly sanitizing redirection operators. An authenticated administrator ca...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120935" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-11-23" data-cvss="9.0">
-  <div class="news-title">CVE-2026-115901 - CRITICAL (9.0)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-24" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-120936 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-11-23</span>
+    <span>2026-11-24</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-115901 | CVSS: 9.0 | Severity: CRITICAL</div>
-  <div class="news-summary">Exploitation requires an identity admitted to a configured trusted IdP application, control of claims selected as the OIDC user identifier, acceptance by configured SSO filters, and a victim with an active Cribl session following a crafted authentication link. Script executes in the Cribl origin, di...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115901" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-120936 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">An arbitrary file creation and truncation vulnerability exists in the File Explorer of ADM. An authenticated low-privileged user can upload a file with crafted path components containing quote and redirection characters. When music.cgi processes the entry for audio playback operations, the unescaped...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120936" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-11-23" data-cvss="6.5">
-  <div class="news-title">CVE-2026-115903 - MEDIUM (6.5)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-24" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-120940 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-11-23</span>
+    <span>2026-11-24</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-115903 | CVSS: 6.5 | Severity: MEDIUM</div>
-  <div class="news-summary">An authenticated attacker must reach the Edge file APIs through the Leader or directly on an Edge node. On affected managed Edge deployments with RBAC, Read Only access permits these calls. Disclosure is limited to files readable by the Edge process under its operating-system permissions and capabil...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115903" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-120940 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">A stack-based buffer overflow in the DHCP Server helper of ASUSTOR ADM allows an unauthenticated attacker on the local network to trigger stack memory corruption by sending a crafted DHCP hostname to a device with DHCP Server enabled. This may disrupt DHCP service.
+Affected products and versions inc...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120940" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-11-23" data-cvss="10.0">
-  <div class="news-title">CVE-2026-134882 - CRITICAL (10.0)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-24" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-120946 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-11-23</span>
+    <span>2026-11-24</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-134882 | CVSS: 10.0 | Severity: CRITICAL</div>
-  <div class="news-summary">A weakness has been identified in TOTOLINK A7100RU 7.4cu.2313_B20191024. This issue affects the function exportOvpn of the file /cgi-bin/cstecgi.cgi of the component CGI Handler. This manipulation of the argument Username causes os command injection. The attack is possible to be carried out remotely...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-134882" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-120946 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">An OS command injection vulnerability in ADM allows remote authenticated administrators to execute arbitrary commands as root. The set action in settings/ddns.cgi fails to sanitize configuration delimiters in user-supplied parameters before writing them into the DDNS configuration file, allowing an ...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120946" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-11-23" data-cvss="8.6">
-  <div class="news-title">CVE-2026-93584 - HIGH (8.6)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-24" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-120947 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-11-23</span>
+    <span>2026-11-24</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-93584 | CVSS: 8.6 | Severity: HIGH</div>
-  <div class="news-summary">An SQL injection vulnerability in OTRS versions 2024.3.1 through 2026.8.1 allows unauthenticated remote attackers to inject arbitrary SQL expressions through the Survey endpoint.
-
-The vulnerability exists in the Kernel::System::Survey::Request::RequestGet() method, which directly incorporates an att...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-93584" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-11-23" data-cvss="3.3">
-  <div class="news-title">CVE-2026-118888 - LOW (3.3)</div>
-  <div class="news-meta">
-    <span class="badge">NVD (NIST)</span>
-    <span>2026-11-23</span>
-  </div>
-  <div class="cve-info">CVE ID: CVE-2026-118888 | CVSS: 3.3 | Severity: LOW</div>
-  <div class="news-summary">ZTE Z80 Ultra product has an improper access control vulnerability. Successful exploitation of this vulnerability may affect confidentiality.</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-118888" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-120947 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">A potential stack-based buffer overflow exists in ADM Defender Firewall configuration handling. Before the fix, firewall policy processing used string operations without sufficient destination-size checks and did not consistently validate array bounds. Malformed or oversized configuration data may c...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120947" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
       </div>
       <a href="#top" class="back-top">⬆ Powrót na górę</a>
@@ -662,7 +662,7 @@ The vulnerability exists in the Kernel::System::Survey::Request::RequestGet() me
 
     <div class="footer">
       <div><strong>Źródła:</strong> RSS + API (NVD, opcjonalnie: VirusTotal, Shodan, AlienVault OTX)</div>
-      <div>Raport wygenerowano: 2026-11-30 08:02:26</div>
+      <div>Raport wygenerowano: 2026-12-01 08:02:30</div>
     </div>
   </div>
 
