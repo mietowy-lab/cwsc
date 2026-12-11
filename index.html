@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Raport Cyberbezpieczeństwa — 2026-12-08</title>
+  <title>Raport Cyberbezpieczeństwa — 2026-12-11</title>
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -118,7 +118,7 @@
   <div class="container">
     <div class="hero">
       <h2>🛡️ Raport Cyberbezpieczeństwa</h2>
-      <p class="sub">Dane z RSS i API | 2026-12-08</p>
+      <p class="sub">Dane z RSS i API | 2026-12-11</p>
 
       <div class="controls">
         <label class="chip"><input type="checkbox" id="filterHigh" checked> High</label>
@@ -136,18 +136,27 @@
       </div>
 
       <div class="stats">
-        <div class="card"><div class="kpi-num"><a href="#incidents">46</a></div><div class="kpi-label">Incydenty</div></div>
-        <div class="card"><div class="kpi-num"><a href="#threats">10</a></div><div class="kpi-label">Zagrożenia</div></div>
-        <div class="card"><div class="kpi-num"><a href="#vulnerabilities">324</a></div><div class="kpi-label">Luki</div></div>
-        <div class="card"><div class="kpi-num"><a href="#top">380</a></div><div class="kpi-label">Łącznie</div></div>
+        <div class="card"><div class="kpi-num"><a href="#incidents">47</a></div><div class="kpi-label">Incydenty</div></div>
+        <div class="card"><div class="kpi-num"><a href="#threats">8</a></div><div class="kpi-label">Zagrożenia</div></div>
+        <div class="card"><div class="kpi-num"><a href="#vulnerabilities">323</a></div><div class="kpi-label">Luki</div></div>
+        <div class="card"><div class="kpi-num"><a href="#top">378</a></div><div class="kpi-label">Łącznie</div></div>
       </div>
     </div>
 
     <div class="divider"></div>
 
     <div class="section" id="incidents">
-      <h3>🚨 Incydenty Bezpieczeństwa (46)</h3>
+      <h3>🚨 Incydenty Bezpieczeństwa (47)</h3>
       <div class="news-grid" data-grid="incidents">
+<div class="card news-item incident" data-sev="none" data-date="2026-12-10" data-cvss="-1">
+  <div class="news-title">Testing ubiquitous binary formats, Part 1: zlib(s)</div>
+  <div class="news-meta">
+    <span class="badge">Project Zero</span>
+    <span>2026-12-10 08:00</span>
+  </div>
+  <div class="news-summary">Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both ...</div>
+  <a href="https://projectzero.google/2026/12/ubiquitous-binary-zlib.html" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
 <div class="card news-item incident" data-sev="none" data-date="2026-12-07" data-cvss="-1">
   <div class="news-title">7th December– Threat Intelligence Report</div>
   <div class="news-meta">
@@ -320,15 +329,6 @@ testing platforms: Aikido’s Attack AI Pentest and XBOW’s Lightspeed in order
   <div class="news-summary">The article is informative and intended for security specialists conducting testing within the scope of a contract. The author is not responsible for any damage caused by the application of the provided information. The distribution of malicious programs, disruption of system operation, and violatio...</div>
   <a href="https://blog.slonser.info/posts/email-attacks/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item incident" data-sev="none" data-date="2023-11-27" data-cvss="-1">
-  <div class="news-title">ISL-2020-005: Missing Hostname Verification and Insecure TrustManager in apache/calcite</div>
-  <div class="news-meta">
-    <span class="badge">Intrigus</span>
-    <span>2023-11-27 00:00</span>
-  </div>
-  <div class="news-summary">The `HttpUtils#getURLConnection` function of apache/calcite before commit 43eeafc disabled hostname verification and used an insecure `TrustManager` for HTTPS connections making clients vulnerable to a machine-in-the-middle attack (MiTM).</div>
-  <a href="https://intrigus.org/advisories/2023/11/27/ISL-2020-005-apache-calcite/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
       </div>
       <a href="#top" class="back-top">⬆ Powrót na górę</a>
     </div>
@@ -336,7 +336,7 @@ testing platforms: Aikido’s Attack AI Pentest and XBOW’s Lightspeed in order
     <div class="divider"></div>
 
     <div class="section" id="threats">
-      <h3>⚠️ Nowe Zagrożenia (10)</h3>
+      <h3>⚠️ Nowe Zagrożenia (8)</h3>
       <div class="news-grid" data-grid="threats">
 <div class="card news-item threat" data-sev="none" data-date="2026-12-04" data-cvss="-1">
   <div class="news-title">Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players</div>
@@ -347,15 +347,6 @@ testing platforms: Aikido’s Attack AI Pentest and XBOW’s Lightspeed in order
   <div class="news-summary">Research by: Alexey Bukhteyev Key Takeaways Introduction Roblox is one of the world’s largest online gaming platforms, where users can play games and create their own. It has 123 million daily active users. Among users who completed age checks, 35% are under 13. Like many gamers, Roblox players look...</div>
   <a href="https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item threat" data-sev="none" data-date="2026-11-18" data-cvss="-1">
-  <div class="news-title">The challenge of defending against bulletproof dead drops on public blockchains</div>
-  <div class="news-meta">
-    <span class="badge">Cisco Talos</span>
-    <span>2026-11-18 11:00</span>
-  </div>
-  <div class="news-summary">The evolution of malware command-and-control (C2) infrastructure has shifted away from fragile, centralized servers and hardcoded domains toward resilient, decentralized blockchain networks that eliminate single points of failure.</div>
-  <a href="https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
 <div class="card news-item threat" data-sev="none" data-date="2026-11-17" data-cvss="-1">
   <div class="news-title">The State of Ransomware Q3 2026</div>
   <div class="news-meta">
@@ -364,15 +355,6 @@ testing platforms: Aikido’s Attack AI Pentest and XBOW’s Lightspeed in order
   </div>
   <div class="news-summary">Ransomware reached record levels in Q3 2026, but the scale of activity is only part of what changed. The ecosystem producing those attacks is becoming increasingly fragmented: more ransomware brands are claiming victims, the top groups account for a smaller share of overall activity, and several maj...</div>
   <a href="https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item threat" data-sev="none" data-date="2026-08-25" data-cvss="-1">
-  <div class="news-title">What's in a tag name? JavaScript, apparently</div>
-  <div class="news-meta">
-    <span class="badge">Portswigger</span>
-    <span>2026-08-25 14:24</span>
-  </div>
-  <div class="news-summary">I was on my laptop, as I often am when there's rubbish on telly, and found myself wondering what characters are allowed in a tag. I knew they had to begin with "a-zA-Z", but what about after that? I t</div>
-  <a href="https://portswigger.net/research/whats-in-a-tag-name-javascript-apparently" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
 <div class="card news-item threat" data-sev="none" data-date="2026-07-20" data-cvss="-1">
   <div class="news-title">Autonomous AI Intrusions Are Here: Lessons from the Hugging Face Compromise</div>
@@ -437,204 +419,213 @@ Along similar lines, Sysdig recently published a blog on JADEPUFFER, which it as
     <div class="divider"></div>
 
     <div class="section" id="vulnerabilities">
-      <h3>🔓 Wykryte Luki (324)</h3>
+      <h3>🔓 Wykryte Luki (323)</h3>
       <div class="news-grid" data-grid="vulnerabilities">
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-03" data-cvss="-1.0">
-  <div class="news-title">Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-11" data-cvss="-1.0">
+  <div class="news-title">Microsoft Releases Update to Address CVE-2026-105519</div>
   <div class="news-meta">
     <span class="badge">Cisco Talos</span>
-    <span>2026-12-03 11:00</span>
+    <span>2026-12-11 01:30</span>
   </div>
-  <div class="news-summary">Talos reconstructed a UAT-10147 operation against a Vietnamese government server, tracing the actor’s reconnaissance, credential attacks, and attempts to exploit web applications and ArcGIS services.</div>
-  <a href="https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="news-summary">Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS. This critical remote code execution (RCE) vulnerability has already been exploited in the wild and organizations should apply the applicable patches immediately.  It has also been added to the </div>
+  <a href="https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-01" data-cvss="-1.0">
-  <div class="news-title">The times, they are a-changing: A look at evolving third-party testing in the agentic AI era</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-10" data-cvss="-1.0">
+  <div class="news-title">Update on the May 2026 GitHub security incident</div>
+  <div class="news-meta">
+    <span class="badge">Github Security Lab</span>
+    <span>2026-12-10 22:01</span>
+  </div>
+  <div class="news-summary">We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.
+The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.</div>
+  <a href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-10" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)</div>
   <div class="news-meta">
     <span class="badge">Cisco Talos</span>
-    <span>2026-12-01 11:00</span>
+    <span>2026-12-10 00:22</span>
   </div>
-  <div class="news-summary">Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.</div>
-  <a href="https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="news-summary">Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8th 2026.</div>
+  <a href="https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-01" data-cvss="-1.0">
-  <div class="news-title">PatchIsland: Orchestration of LLM Agents for Continuous Vulnerability Repair (to appear)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-09" data-cvss="-1.0">
+  <div class="news-title">12 years of the GitHub Security Bug Bounty program</div>
   <div class="news-meta">
-    <span class="badge">Kaist Hacking Lab</span>
-    <span>2026-12-01 00:00</span>
+    <span class="badge">Github Security Lab</span>
+    <span>2026-12-09 17:01</span>
   </div>
-  <div class="news-summary"></div>
-  <a href="https://hacking.kaist.ac.kr/publication/kim-patchisland/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="news-summary">2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.
+The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub B...</div>
+  <a href="https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-01" data-cvss="5.4">
-  <div class="news-title">CVE-2026-118699 - MEDIUM (5.4)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-08" data-cvss="-1.0">
+  <div class="news-title">Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities</div>
   <div class="news-meta">
-    <span class="badge">NVD (NIST)</span>
-    <span>2026-12-01</span>
+    <span class="badge">Cisco Talos</span>
+    <span>2026-12-08 21:47</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-118699 | CVSS: 5.4 | Severity: MEDIUM</div>
-  <div class="news-summary">The WP Express Checkout (Fast Payments via PayPal & Stripe) plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wp_ppdg_payment[payer][name][given_name]' parameter in all versions up to, and including, 2.5.5 due to insufficient input sanitization and output escaping. This make...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-118699" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="news-summary">Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as "critical."
+Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.</div>
+  <a href="https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-01" data-cvss="6.2">
-  <div class="news-title">CVE-2026-118998 - MEDIUM (6.2)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-08" data-cvss="-1.0">
+  <div class="news-title">The December 2026 Security Update Review</div>
   <div class="news-meta">
-    <span class="badge">NVD (NIST)</span>
-    <span>2026-12-01</span>
+    <span class="badge">Zdi</span>
+    <span>2026-12-08 19:38</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-118998 | CVSS: 6.2 | Severity: MEDIUM</div>
-  <div class="news-summary">Permission control vulnerability in the Gallery module. Impact: Successful exploitation of this vulnerability may affect service confidentiality.</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-118998" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="news-summary">Update (December 10, 2026): Microsoft has released an emergency out-of-band patch for a second actively exploited IIS vulnerability, CVE-2026-105519. The flaw is caused by an improper path-equivalence weakness in IIS (CVSS 8.1) and could allow an unauthenticated attacker to bypass application access...</div>
+  <a href="https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-01" data-cvss="3.3">
-  <div class="news-title">CVE-2026-118999 - LOW (3.3)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-08" data-cvss="-1.0">
+  <div class="news-title">Racing past HTTPS-First</div>
   <div class="news-meta">
-    <span class="badge">NVD (NIST)</span>
-    <span>2026-12-01</span>
+    <span class="badge">Portswigger</span>
+    <span>2026-12-08 14:28</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-118999 | CVSS: 3.3 | Severity: LOW</div>
-  <div class="news-summary">Permission control vulnerability in the theme setting module. Impact: Successful exploitation of this vulnerability may affect service confidentiality.</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-118999" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="news-summary">Solving "CORS vulnerability with trusted insecure protocols" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a plain-HTTP top-level navigation, and wh</div>
+  <a href="https://portswigger.net/research/racing-past-https-first" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-01" data-cvss="4.0">
-  <div class="news-title">CVE-2026-119004 - MEDIUM (4.0)</div>
-  <div class="news-meta">
-    <span class="badge">NVD (NIST)</span>
-    <span>2026-12-01</span>
-  </div>
-  <div class="cve-info">CVE ID: CVE-2026-119004 | CVSS: 4.0 | Severity: MEDIUM</div>
-  <div class="news-summary">Permission control vulnerability in the contacts module. Impact: Successful exploitation of this vulnerability may affect data integrity.</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-119004" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-01" data-cvss="4.0">
-  <div class="news-title">CVE-2026-119005 - MEDIUM (4.0)</div>
+<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-04" data-cvss="5.9">
+  <div class="news-title">CVE-2026-120376 - MEDIUM (5.9)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-01</span>
+    <span>2026-12-04</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-119005 | CVSS: 4.0 | Severity: MEDIUM</div>
-  <div class="news-summary">Permission control vulnerability in the Settings module. Impact: Successful exploitation of this vulnerability may affect availability.</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-119005" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-120376 | CVSS: 5.9 | Severity: MEDIUM</div>
+  <div class="news-summary">An **out-of-bounds read** flaw has been found in the process_host_announce() function in source3/nmbd/nmbd_incomingdgrams.c of the NetBIOS browse handling in the **Samba** package. The function reads the announcement comment without checking that the comment is inside the datagram. The read continue...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120376" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-01" data-cvss="5.0">
-  <div class="news-title">CVE-2026-119009 - MEDIUM (5.0)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-04" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-128360 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-01</span>
+    <span>2026-12-04</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-119009 | CVSS: 5.0 | Severity: MEDIUM</div>
-  <div class="news-summary">OOB read vulnerability in the file preview module. Impact: Successful exploitation of this vulnerability may affect service confidentiality.</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-119009" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-128360 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">Incorrect Authorization vulnerability in ash_sql allows a caller in a multitenant application to receive aggregate values computed from another tenant's rows.
+
+An aggregate can be given a tenant with the tenant option of Ash.Query.aggregate/5. AshSql.Aggregate.Lateral.add_aggregates/6 read only part...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128360" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-01" data-cvss="5.3">
-  <div class="news-title">CVE-2026-119011 - MEDIUM (5.3)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-04" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-139967 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-01</span>
+    <span>2026-12-04</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-119011 | CVSS: 5.3 | Severity: MEDIUM</div>
-  <div class="news-summary">DoS vulnerability in the DSoftBus module. Impact: Successful exploitation of this vulnerability will affect availability.</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-119011" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-139967 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">Insertion of Sensitive Information into Log File vulnerability in team-alembic ash_authentication allows a reader of the audit log to sign in as any user who has signed in with an API key.
+
+The audit_log add-on records every public argument of an audited action that is not marked sensitive?. The API...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139967" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-01" data-cvss="5.1">
-  <div class="news-title">CVE-2026-119012 - MEDIUM (5.1)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-04" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-140436 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-01</span>
+    <span>2026-12-04</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-119012 | CVSS: 5.1 | Severity: MEDIUM</div>
-  <div class="news-summary">Vulnerability of improper authentication in the DSoftBus module. Impact: Successful exploitation of this vulnerability will affect availability.</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-119012" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-140436 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">Improper Restriction of Recursive Entity References vulnerability in YamlElixir.Mapper in KamilLelonek yaml_elixir allows an attacker to exhaust the memory of the BEAM node via a YAML document with nested anchors and aliases.
+
+yamerl resolves each alias to the term of its anchor, so the parsed docum...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140436" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-01" data-cvss="-1.0">
-  <div class="news-title">CVE-2026-128115 - N/A (N/A)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-04" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-140867 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-01</span>
+    <span>2026-12-04</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-128115 | CVSS: N/A | Severity: N/A</div>
-  <div class="news-summary">claw-code versions 0.1.11 through 0.1.16 load stdio MCP server definitions from project-controlled configuration files and start their configured commands during startup tool discovery. A repository can therefore cause a program to execute with the privileges of a user who runs claw-code from that r...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128115" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-140867 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">Incorrect authorization vulnerability in Ash allows an actor to read counts, sums and attribute values of related records they cannot read via aggregates.
+
+Ash.Actions.Read (lib/ash/actions/read/read.ex) authorized an aggregate in two passes. Ash.Filter.relationship_filters/7 built a policy filter f...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140867" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-01" data-cvss="7.7">
-  <div class="news-title">CVE-2026-130470 - HIGH (7.7)</div>
+<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-04" data-cvss="5.4">
+  <div class="news-title">CVE-2026-144735 - MEDIUM (5.4)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-01</span>
+    <span>2026-12-04</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-130470 | CVSS: 7.7 | Severity: HIGH</div>
-  <div class="news-summary">A cryptographic weakness exists in Foxit PDF Editor/Reader’s AES-256 file encryption implementation. Encryption keys are derived from predictable data rather than generated using a cryptographically secure random source, significantly reducing their effective entropy and potentially allowing attacke...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130470" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-144735 | CVSS: 5.4 | Severity: MEDIUM</div>
+  <div class="news-summary">The S-HR Human Resource Management System developed by Interinfo has a Stored Cross-Site Scripting vulnerability. Authenticated remote attackers can upload HTML attachments via a specific function, resulting in the execution of malicious JavaScript code when a user opens the attachment link.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144735" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-01" data-cvss="6.1">
-  <div class="news-title">CVE-2026-130472 - MEDIUM (6.1)</div>
+<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-04" data-cvss="6.5">
+  <div class="news-title">CVE-2026-144736 - MEDIUM (6.5)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-01</span>
+    <span>2026-12-04</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-130472 | CVSS: 6.1 | Severity: MEDIUM</div>
-  <div class="news-summary">An out-of-bounds read vulnerability exists in the Foxit PDF Editor/Reader’s handling of malformed images with soft masks. Insufficient validation of image-decoding data may result in an out-of-bounds read and application crash.</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130472" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-144736 | CVSS: 6.5 | Severity: MEDIUM</div>
+  <div class="news-summary">The S-HR Human Resource Management System developed by Interinfo has an Arbitrary File Read vulnerability. Authenticated remote attackers can exploit Absolute Path Traversal to download arbitrary system files.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144736" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-01" data-cvss="7.8">
-  <div class="news-title">CVE-2026-130473 - HIGH (7.8)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-04" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-105939 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-01</span>
+    <span>2026-12-04</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-130473 | CVSS: 7.8 | Severity: HIGH</div>
-  <div class="news-summary">A path hijacking vulnerability exists in the Foxit PDF Editor/Reader’s startup process because it invokes a system utility without using an absolute path. An attacker may exploit the user-controlled command search path to execute arbitrary code with the victim’s privileges.</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130473" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-105939 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">An uncontrolled resource consumption vulnerability in the Qt QWebSocket and QWebSocketServer classes of the Qt WebSockets module.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105939" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-01" data-cvss="5.5">
-  <div class="news-title">CVE-2026-130474 - MEDIUM (5.5)</div>
+<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-04" data-cvss="8.8">
+  <div class="news-title">CVE-2026-118966 - HIGH (8.8)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-01</span>
+    <span>2026-12-04</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-130474 | CVSS: 5.5 | Severity: MEDIUM</div>
-  <div class="news-summary">A signature validation vulnerability exists in Foxit PDF Editor/Reader due to insufficient semantic verification of incrementally updated PDF documents. An attacker may alter the displayed content of a signed document while its digital signature continues to appear valid, enabling content spoofing.</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130474" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-118966 | CVSS: 8.8 | Severity: HIGH</div>
+  <div class="news-summary">A missing authentication vulnerability in the SSH server of Nokia SR Linux allows an unauthenticated attacker with adjacent network access to execute arbitrary system commands on the affected device. This issue affects SR Linux versions earlier than 24.10.9, 25.10.7 and 26.10.1 running on 7215 IXS, ...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-118966" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-01" data-cvss="5.5">
-  <div class="news-title">CVE-2026-130475 - MEDIUM (5.5)</div>
+<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-04" data-cvss="7.1">
+  <div class="news-title">CVE-2026-136044 - HIGH (7.1)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-01</span>
+    <span>2026-12-04</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-130475 | CVSS: 5.5 | Severity: MEDIUM</div>
-  <div class="news-summary">Foxit PDF Editor/Reader does not require explicit user approval before untrusted PDF scripts invoke SOAP.request(). A specially crafted document can therefore trigger silent network requests when opened, potentially resulting in unauthorized access to network resources or sensitive information discl...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130475" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-136044 | CVSS: 7.1 | Severity: HIGH</div>
+  <div class="news-summary">Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Nks Responsive Filterable Portfolio responsive-filterable-portfolio allows Stored XSS.This issue affects Responsive Filterable Portfolio: from n/a through 1.0.28.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136044" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-01" data-cvss="4.3">
-  <div class="news-title">CVE-2026-133936 - MEDIUM (4.3)</div>
+<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-04" data-cvss="6.5">
+  <div class="news-title">CVE-2026-136055 - MEDIUM (6.5)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-01</span>
+    <span>2026-12-04</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-133936 | CVSS: 4.3 | Severity: MEDIUM</div>
-  <div class="news-summary">The Appointment Booking Plugin – LatePoint | Calendar & Scheduling for WordPress plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 5.7.10. This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it pos...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133936" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-136055 | CVSS: 6.5 | Severity: MEDIUM</div>
+  <div class="news-summary">Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Qode Interactive Qode Essential Addons qode-essential-addons allows Stored XSS.This issue affects Qode Essential Addons: from n/a before 1.6.10.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136055" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-01" data-cvss="7.2">
-  <div class="news-title">CVE-2026-135621 - HIGH (7.2)</div>
+<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-04" data-cvss="8.1">
+  <div class="news-title">CVE-2026-137449 - HIGH (8.1)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-01</span>
+    <span>2026-12-04</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-135621 | CVSS: 7.2 | Severity: HIGH</div>
-  <div class="news-summary">The WP Express Checkout plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wpec_data' (and 'data') parameters in versions up to, and including, 2.5.5 This is due to insufficient input sanitization and output escaping on the order item name, which is accepted from an unauthent...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-135621" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-137449 | CVSS: 8.1 | Severity: HIGH</div>
+  <div class="news-summary">Cross-Site request forgery (CSRF) vulnerability in DivvyDrive Bilişim Teknolojileri A.Ş. DivvyDrive allows Cross Site Request Forgery.
+
+This issue affects DivvyDrive: from 4.8.3.2 before 4.8.3.13.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-137449" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-01" data-cvss="4.3">
-  <div class="news-title">CVE-2026-137355 - MEDIUM (4.3)</div>
+<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-04" data-cvss="7.1">
+  <div class="news-title">CVE-2026-138128 - HIGH (7.1)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-01</span>
+    <span>2026-12-04</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-137355 | CVSS: 4.3 | Severity: MEDIUM</div>
-  <div class="news-summary">The WPGlobus plugin for WordPress is vulnerable to unauthorized modification of data due to a missing capability check on the on_process_ajax() function in versions up to, and including, 3.0.7 The handler is registered on the wp_ajax_WPGlobus_process_ajax hook with no nopriv counterpart, and only th...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-137355" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-138128 | CVSS: 7.1 | Severity: HIGH</div>
+  <div class="news-summary">Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Nks Vertical News Scroller vertical-news-scroller allows Stored XSS.This issue affects Vertical News Scroller: from n/a through 1.33.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138128" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
       </div>
       <a href="#top" class="back-top">⬆ Powrót na górę</a>
@@ -642,7 +633,7 @@ Along similar lines, Sysdig recently published a blog on JADEPUFFER, which it as
 
     <div class="footer">
       <div><strong>Źródła:</strong> RSS + API (NVD, opcjonalnie: VirusTotal, Shodan, AlienVault OTX)</div>
-      <div>Raport wygenerowano: 2026-12-08 08:02:33</div>
+      <div>Raport wygenerowano: 2026-12-11 08:02:30</div>
     </div>
   </div>
 
