@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Raport Cyberbezpieczeństwa — 2026-12-16</title>
+  <title>Raport Cyberbezpieczeństwa — 2026-12-20</title>
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -118,7 +118,7 @@
   <div class="container">
     <div class="hero">
       <h2>🛡️ Raport Cyberbezpieczeństwa</h2>
-      <p class="sub">Dane z RSS i API | 2026-12-16</p>
+      <p class="sub">Dane z RSS i API | 2026-12-20</p>
 
       <div class="controls">
         <label class="chip"><input type="checkbox" id="filterHigh" checked> High</label>
@@ -138,8 +138,8 @@
       <div class="stats">
         <div class="card"><div class="kpi-num"><a href="#incidents">46</a></div><div class="kpi-label">Incydenty</div></div>
         <div class="card"><div class="kpi-num"><a href="#threats">8</a></div><div class="kpi-label">Zagrożenia</div></div>
-        <div class="card"><div class="kpi-num"><a href="#vulnerabilities">324</a></div><div class="kpi-label">Luki</div></div>
-        <div class="card"><div class="kpi-num"><a href="#top">378</a></div><div class="kpi-label">Łącznie</div></div>
+        <div class="card"><div class="kpi-num"><a href="#vulnerabilities">321</a></div><div class="kpi-label">Luki</div></div>
+        <div class="card"><div class="kpi-num"><a href="#top">375</a></div><div class="kpi-label">Łącznie</div></div>
       </div>
     </div>
 
@@ -148,6 +148,15 @@
     <div class="section" id="incidents">
       <h3>🚨 Incydenty Bezpieczeństwa (46)</h3>
       <div class="news-grid" data-grid="incidents">
+<div class="card news-item incident" data-sev="none" data-date="2026-12-17" data-cvss="-1">
+  <div class="news-title">Pour one out for our incident response friends</div>
+  <div class="news-meta">
+    <span class="badge">Cisco Talos</span>
+    <span>2026-12-17 19:00</span>
+  </div>
+  <div class="news-summary">In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.</div>
+  <a href="https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
 <div class="card news-item incident" data-sev="none" data-date="2026-12-14" data-cvss="-1">
   <div class="news-title">14th December– Threat Intelligence Report</div>
   <div class="news-meta">
@@ -183,15 +192,6 @@
   </div>
   <div class="news-summary">Hacking HTML sanitizers In this post, I'll show you how I attacked fifteen popular HTML sanitizers. We'll start by clobbering native DOM functions, then overflow HTML entities until a sanitizer falls</div>
   <a href="https://portswigger.net/research/hypertext-mischief-language" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item incident" data-sev="none" data-date="2026-11-25" data-cvss="-1">
-  <div class="news-title">The Great Escape: Tradecraft insights from an agentic swarm</div>
-  <div class="news-meta">
-    <span class="badge">Cisco Talos</span>
-    <span>2026-11-25 11:00</span>
-  </div>
-  <div class="news-summary">The OpenAI-linked swarm activity in 2026 is fully traceable through public records. This blog analyzes its tradecraft and compares it to early signals and behaviors from current agentic attack activity seen in the wild.</div>
-  <a href="https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
 <div class="card news-item incident" data-sev="none" data-date="2026-11-23" data-cvss="-1">
   <div class="news-title">23rd November – Threat Intelligence Report</div>
@@ -418,212 +418,195 @@ Along similar lines, Sysdig recently published a blog on JADEPUFFER, which it as
     <div class="divider"></div>
 
     <div class="section" id="vulnerabilities">
-      <h3>🔓 Wykryte Luki (324)</h3>
+      <h3>🔓 Wykryte Luki (321)</h3>
       <div class="news-grid" data-grid="vulnerabilities">
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-12" data-cvss="-1.0">
-  <div class="news-title">Pwned as intended: weaponizing documentation at scale</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-18" data-cvss="-1.0">
+  <div class="news-title">Concurrency in the Linux IP stack using RSS and IP fragmentation</div>
+  <div class="news-meta">
+    <span class="badge">Project Zero</span>
+    <span>2026-12-18 08:00</span>
+  </div>
+  <div class="news-summary">The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to c...</div>
+  <a href="https://projectzero.google/2026/12/linux-ip-concurrency.html" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-18" data-cvss="-1.0">
+  <div class="news-title">Apple macOS SMB2 CREATE response parsing type confusion vulnerability</div>
+  <div class="news-meta">
+    <span class="badge">Talos Reports</span>
+    <span>2026-12-18 00:00</span>
+  </div>
+  <div class="news-summary"></div>
+  <a href="https://talosintelligence.com/vulnerability_reports/TALOS-2026-2450" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-18" data-cvss="-1.0">
+  <div class="news-title">Apple macOS SMB filesystem readdir attribute packing out-of-bounds write vulnerability</div>
+  <div class="news-meta">
+    <span class="badge">Talos Reports</span>
+    <span>2026-12-18 00:00</span>
+  </div>
+  <div class="news-summary"></div>
+  <a href="https://talosintelligence.com/vulnerability_reports/TALOS-2026-2515" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-18" data-cvss="-1.0">
+  <div class="news-title">Apple Safari JavaScriptCore Yarr JIT Unicode out-of-bounds write vulnerability</div>
+  <div class="news-meta">
+    <span class="badge">Talos Reports</span>
+    <span>2026-12-18 00:00</span>
+  </div>
+  <div class="news-summary"></div>
+  <a href="https://talosintelligence.com/vulnerability_reports/TALOS-2026-2508" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-18" data-cvss="-1.0">
+  <div class="news-title">Apple macOS ramrod arbitrary argv[0] execution vulnerability</div>
+  <div class="news-meta">
+    <span class="badge">Talos Reports</span>
+    <span>2026-12-18 00:00</span>
+  </div>
+  <div class="news-summary"></div>
+  <a href="https://talosintelligence.com/vulnerability_reports/TALOS-2024-2010" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-17" data-cvss="-1.0">
+  <div class="news-title">What damage can you do with response header injection?</div>
   <div class="news-meta">
     <span class="badge">Portswigger</span>
-    <span>2026-12-12 17:00</span>
+    <span>2026-12-17 13:56</span>
   </div>
-  <div class="news-summary">TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-</div>
-  <a href="https://portswigger.net/research/pwned-as-intended" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="news-summary">A response header injection is often written off as a low-impact bug. In this post I'll show how a single injected header can silently exfiltrate secrets, poison the browser cache, fix sessions, plant</div>
+  <a href="https://portswigger.net/research/response-header-injection" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-11" data-cvss="-1.0">
-  <div class="news-title">Microsoft Releases Update to Address CVE-2026-105519</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-17" data-cvss="-1.0">
+  <div class="news-title">Microsoft InstallService Checkpoint File Out-of-Bounds Read Vulnerability</div>
   <div class="news-meta">
-    <span class="badge">Cisco Talos</span>
-    <span>2026-12-11 01:30</span>
+    <span class="badge">Talos Reports</span>
+    <span>2026-12-17 00:00</span>
   </div>
-  <div class="news-summary">Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS.</div>
-  <a href="https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="news-summary"></div>
+  <a href="https://talosintelligence.com/vulnerability_reports/TALOS-2026-2513" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-10" data-cvss="-1.0">
-  <div class="news-title">Update on the May 2026 GitHub security incident</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-17" data-cvss="-1.0">
+  <div class="news-title">Windows Workstation Service EncodedPassword Information Disclosure Vulnerability</div>
   <div class="news-meta">
-    <span class="badge">Github Security Lab</span>
-    <span>2026-12-10 22:01</span>
+    <span class="badge">Talos Reports</span>
+    <span>2026-12-17 00:00</span>
   </div>
-  <div class="news-summary">We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.
-The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.</div>
-  <a href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="news-summary"></div>
+  <a href="https://talosintelligence.com/vulnerability_reports/TALOS-2026-2561" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-10" data-cvss="-1.0">
-  <div class="news-title">CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-16" data-cvss="-1.0">
+  <div class="news-title">The Apple Security Update Review for December 2026</div>
   <div class="news-meta">
-    <span class="badge">Cisco Talos</span>
-    <span>2026-12-10 00:22</span>
+    <span class="badge">Zdi</span>
+    <span>2026-12-16 17:43</span>
   </div>
-  <div class="news-summary">Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8th 2026.</div>
-  <a href="https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="news-summary">Welcome back to our monthly look at Apple security patches. Apple shipped a big one this cycle, with fixes spanning nearly the whole product line at once. You may have noticed the design is a bit different this month. Let me know if you like it or if further tweaks are needed.For the December 2026 r...</div>
+  <a href="https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-09" data-cvss="-1.0">
-  <div class="news-title">12 years of the GitHub Security Bug Bounty program</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-16" data-cvss="-1.0">
+  <div class="news-title">Econolite Cobalt Linux root user unsafe default vulnerability</div>
   <div class="news-meta">
-    <span class="badge">Github Security Lab</span>
-    <span>2026-12-09 17:01</span>
+    <span class="badge">Talos Reports</span>
+    <span>2026-12-16 00:00</span>
   </div>
-  <div class="news-summary">2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.
-The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub B...</div>
-  <a href="https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="news-summary"></div>
+  <a href="https://talosintelligence.com/vulnerability_reports/TALOS-2026-2397" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-09" data-cvss="7.3">
-  <div class="news-title">CVE-2024-58345 - HIGH (7.3)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-16" data-cvss="-1.0">
+  <div class="news-title">Econolite Cobalt S02prescript privilege escalation vulnerability</div>
   <div class="news-meta">
-    <span class="badge">NVD (NIST)</span>
-    <span>2026-12-09</span>
+    <span class="badge">Talos Reports</span>
+    <span>2026-12-16 00:00</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2024-58345 | CVSS: 7.3 | Severity: HIGH</div>
-  <div class="news-summary">OS Command Injection Vulnerability in Hitachi Storage Navigator.
-
-This issue affects Hitachi Virtual Storage Platform G1000, G1500, F1500: before DKCMAIN 80-06-95-00/00, SVP 80-06-90/00; Hitachi Virtual Storage Platform 5100, 5500, 5100H, 5500H, 5200, 5600, 5200H, 5600H: before DKCMAIN 90-09-23-00/0...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2024-58345" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="news-summary"></div>
+  <a href="https://talosintelligence.com/vulnerability_reports/TALOS-2026-2399" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-09" data-cvss="7.3">
-  <div class="news-title">CVE-2024-58346 - HIGH (7.3)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-16" data-cvss="-1.0">
+  <div class="news-title">Econolite Cobalt S03apps privilege escalation vulnerability</div>
   <div class="news-meta">
-    <span class="badge">NVD (NIST)</span>
-    <span>2026-12-09</span>
+    <span class="badge">Talos Reports</span>
+    <span>2026-12-16 00:00</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2024-58346 | CVSS: 7.3 | Severity: HIGH</div>
-  <div class="news-summary">OS Command Injection Vulnerability in Hitachi Storage Navigator.
-
-This issue affects Hitachi Virtual Storage Platform G1000, G1500, F1500: before DKCMAIN 80-06-96-00/00, SVP 80-06-91/00; Hitachi Virtual Storage Platform 5100, 5500, 5100H, 5500H, 5200, 5600, 5200H, 5600H: before DKCMAIN 90-09-24-00/0...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2024-58346" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="news-summary"></div>
+  <a href="https://talosintelligence.com/vulnerability_reports/TALOS-2026-2400" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-09" data-cvss="7.3">
-  <div class="news-title">CVE-2024-58347 - HIGH (7.3)</div>
+<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-13" data-cvss="7.1">
+  <div class="news-title">CVE-2026-136086 - HIGH (7.1)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-09</span>
+    <span>2026-12-13</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2024-58347 | CVSS: 7.3 | Severity: HIGH</div>
-  <div class="news-summary">OS Command Injection Vulnerability in Hitachi Storage Navigator.
-
-This issue affects Hitachi Virtual Storage Platform G100, G200, G400, G600, G800, F400, F600, F800: before DKCMAIN 83-06-23-X0/00, SVP 83-06-24-X0/00; Hitachi Virtual Storage Platform G130, G150, G350, G370, G700, G900, F350, F370, F7...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2024-58347" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-136086 | CVSS: 7.1 | Severity: HIGH</div>
+  <div class="news-summary">Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Magepeople inc. WpEvently mage-eventpress allows Stored XSS.This issue affects WpEvently: from n/a before 5.7.18.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136086" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-09" data-cvss="3.5">
-  <div class="news-title">CVE-2025-15717 - LOW (3.5)</div>
+<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-13" data-cvss="7.1">
+  <div class="news-title">CVE-2026-141003 - HIGH (7.1)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-09</span>
+    <span>2026-12-13</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2025-15717 | CVSS: 3.5 | Severity: LOW</div>
-  <div class="news-summary">The UsersWP  WordPress plugin before 1.2.37 does not sanitise and escape the icon setting of its form builder fields before it is used in an admin page, which could allow high privilege users such as admin to perform Stored Cross-Site Scripting attacks even when the unfiltered_html capability is dis...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-15717" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-141003 | CVSS: 7.1 | Severity: HIGH</div>
+  <div class="news-summary">Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPMU DEV Branda branda-white-labeling allows Reflected XSS.This issue affects Branda: from n/a before 3.4.34.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-141003" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-09" data-cvss="6.5">
-  <div class="news-title">CVE-2025-71480 - MEDIUM (6.5)</div>
+<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-13" data-cvss="6.5">
+  <div class="news-title">CVE-2026-147314 - MEDIUM (6.5)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-09</span>
+    <span>2026-12-13</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2025-71480 | CVSS: 6.5 | Severity: MEDIUM</div>
-  <div class="news-summary">Shinobi before commit 92d34a63 contains a path traversal vulnerability in the HLS stream API route in libs/webServerStreamPaths.js that allows authenticated attackers to read arbitrary files via the :file parameter. Low-privileged accounts permitted to watch a monitor's stream can send encoded ..%2f...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-71480" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-147314 | CVSS: 6.5 | Severity: MEDIUM</div>
+  <div class="news-summary">Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in CozyThemes Cozy Blocks cozy-addons allows Stored XSS.This issue affects Cozy Blocks: from n/a before 2.2.32.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-147314" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-09" data-cvss="8.1">
-  <div class="news-title">CVE-2025-71481 - HIGH (8.1)</div>
+<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-13" data-cvss="8.8">
+  <div class="news-title">CVE-2026-148743 - HIGH (8.8)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-09</span>
+    <span>2026-12-13</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2025-71481 | CVSS: 8.1 | Severity: HIGH</div>
-  <div class="news-summary">Shinobi before commit faf94ed6 contains an authentication bypass vulnerability in s.superAuth and superUserAuth that accepts the stored superuser password hash from super.json as a valid password. Attackers who obtain the hash, such as by reading super.json through a file disclosure flaw, can log in...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-71481" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-148743 | CVSS: 8.8 | Severity: HIGH</div>
+  <div class="news-summary">Cross-Site Request Forgery (CSRF) vulnerability in TrackShip TrackShip for WooCommerce trackship-for-woocommerce allows Cross Site Request Forgery.This issue affects TrackShip for WooCommerce: from n/a before 2.1.0.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-148743" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-09" data-cvss="5.3">
-  <div class="news-title">CVE-2025-9480 - MEDIUM (5.3)</div>
+<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-13" data-cvss="7.1">
+  <div class="news-title">CVE-2026-148745 - HIGH (7.1)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-09</span>
+    <span>2026-12-13</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2025-9480 | CVSS: 5.3 | Severity: MEDIUM</div>
-  <div class="news-summary">Insecure Inherited Permissions in Hitachi Storage Navigator.
-
-This issue affects Hitachi Virtual Storage Platform G130, G150, G350, G370, G700, G900, F350, F370, F700, F900: before DKCMAIN 88-08-18-xx/00, SVP 88-08-20-xx/00; Hitachi Virtual Storage Platform E390, E590, E790, E990, E1090, E390H, E590...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-9480" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-148745 | CVSS: 7.1 | Severity: HIGH</div>
+  <div class="news-summary">Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Cozmoslabs Paid Member Subscriptions paid-member-subscriptions allows Stored XSS.This issue affects Paid Member Subscriptions: from n/a before 3.1.7.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-148745" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-09" data-cvss="8.1">
-  <div class="news-title">CVE-2026-101332 - HIGH (8.1)</div>
+<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-13" data-cvss="6.5">
+  <div class="news-title">CVE-2026-148746 - MEDIUM (6.5)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-09</span>
+    <span>2026-12-13</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-101332 | CVSS: 8.1 | Severity: HIGH</div>
-  <div class="news-summary">The BackWPup  WordPress plugin before 5.7.9 does not avoid storing a reusable administrator authentication cookie in the database included in its backups, allowing unauthenticated attackers who can download a backup on servers that ignore .htaccess to forge an administrator session when a non-defaul...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-101332" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-148746 | CVSS: 6.5 | Severity: MEDIUM</div>
+  <div class="news-summary">Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Cozmoslabs Paid Member Subscriptions paid-member-subscriptions allows Stored XSS.This issue affects Paid Member Subscriptions: from n/a before 3.1.7.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-148746" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-09" data-cvss="5.3">
-  <div class="news-title">CVE-2026-102921 - MEDIUM (5.3)</div>
+<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-13" data-cvss="8.8">
+  <div class="news-title">CVE-2026-148749 - HIGH (8.8)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-09</span>
+    <span>2026-12-13</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-102921 | CVSS: 5.3 | Severity: MEDIUM</div>
-  <div class="news-summary">The Mailchimp for WooCommerce WordPress plugin before 6.4 does not verify that a request comes from the owner of an email address before recording a subscribed marketing-consent status for it, allowing unauthenticated attackers to opt arbitrary email addresses into the store's Mailchimp audience.</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-102921" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-148749 | CVSS: 8.8 | Severity: HIGH</div>
+  <div class="news-summary">Cross-Site Request Forgery (CSRF) vulnerability in WPDeveloper NotificationX notificationx allows Cross Site Request Forgery.This issue affects NotificationX: from n/a before 3.4.1.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-148749" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-09" data-cvss="8.1">
-  <div class="news-title">CVE-2026-103698 - HIGH (8.1)</div>
+<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-13" data-cvss="7.1">
+  <div class="news-title">CVE-2026-148756 - HIGH (7.1)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-09</span>
+    <span>2026-12-13</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2026-103698 | CVSS: 8.1 | Severity: HIGH</div>
-  <div class="news-summary">The Anti-Malware Security and Brute-Force Firewall WordPress plugin before 4.23.91 does not require authentication on its quarantine-restore functionality and can be made to disclose an administrator's internal access token to unauthenticated users, allowing an unauthenticated attacker to restore pr...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-103698" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-09" data-cvss="7.5">
-  <div class="news-title">CVE-2026-103699 - HIGH (7.5)</div>
-  <div class="news-meta">
-    <span class="badge">NVD (NIST)</span>
-    <span>2026-12-09</span>
-  </div>
-  <div class="cve-info">CVE ID: CVE-2026-103699 | CVSS: 7.5 | Severity: HIGH</div>
-  <div class="news-summary">The Anti-Malware Security and Brute-Force Firewall WordPress plugin before 4.23.91 does not use WordPress nonces and builds its own anti-CSRF token from a client-supplied header without a trusted-proxy check, allowing an unauthenticated attacker to forge a token that is accepted in an administrator'...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-103699" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-09" data-cvss="7.1">
-  <div class="news-title">CVE-2026-103700 - HIGH (7.1)</div>
-  <div class="news-meta">
-    <span class="badge">NVD (NIST)</span>
-    <span>2026-12-09</span>
-  </div>
-  <div class="cve-info">CVE ID: CVE-2026-103700 | CVSS: 7.1 | Severity: HIGH</div>
-  <div class="news-summary">The Anti-Malware Security and Brute-Force Firewall WordPress plugin before 4.23.91 does not escape stored firewall-definition data before rendering it on its own administration screen and does not use WordPress nonces, so an unauthenticated attacker who forges the Anti-Malware Security and Brute-For...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-103700" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-09" data-cvss="-1.0">
-  <div class="news-title">CVE-2026-111187 - N/A (N/A)</div>
-  <div class="news-meta">
-    <span class="badge">NVD (NIST)</span>
-    <span>2026-12-09</span>
-  </div>
-  <div class="cve-info">CVE ID: CVE-2026-111187 | CVSS: N/A | Severity: N/A</div>
-  <div class="news-summary">Rejected reason: This CVE ID is a duplicate of CVE-2026-120505. Please use CVE-2026-120505 instead.</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-111187" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-09" data-cvss="-1.0">
-  <div class="news-title">CVE-2026-111188 - N/A (N/A)</div>
-  <div class="news-meta">
-    <span class="badge">NVD (NIST)</span>
-    <span>2026-12-09</span>
-  </div>
-  <div class="cve-info">CVE ID: CVE-2026-111188 | CVSS: N/A | Severity: N/A</div>
-  <div class="news-summary">Rejected reason: This CVE ID is a duplicate of CVE-2026-120506. Please use CVE-2026-120506 instead.</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-111188" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-09" data-cvss="6.6">
-  <div class="news-title">CVE-2026-111963 - MEDIUM (6.6)</div>
-  <div class="news-meta">
-    <span class="badge">NVD (NIST)</span>
-    <span>2026-12-09</span>
-  </div>
-  <div class="cve-info">CVE ID: CVE-2026-111963 | CVSS: 6.6 | Severity: MEDIUM</div>
-  <div class="news-summary">The Total Upkeep  WordPress plugin before 1.17.5 does not validate or contain file paths supplied by the remote source of a Direct Transfer migration before writing the received files to disk, allowing a malicious or compromised migration source to write arbitrary files anywhere the web server can w...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-111963" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-148756 | CVSS: 7.1 | Severity: HIGH</div>
+  <div class="news-summary">Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WC Lovers WCFM Membership wc-multivendor-membership allows Stored XSS.This issue affects WCFM Membership: from n/a before 2.12.1.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-148756" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
       </div>
       <a href="#top" class="back-top">⬆ Powrót na górę</a>
@@ -631,7 +614,7 @@ This issue affects Hitachi Virtual Storage Platform G130, G150, G350, G370, G700
 
     <div class="footer">
       <div><strong>Źródła:</strong> RSS + API (NVD, opcjonalnie: VirusTotal, Shodan, AlienVault OTX)</div>
-      <div>Raport wygenerowano: 2026-12-16 08:02:37</div>
+      <div>Raport wygenerowano: 2026-12-20 08:03:35</div>
     </div>
   </div>
 
