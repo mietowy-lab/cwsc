@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Raport Cyberbezpieczeństwa — 2026-12-24</title>
+  <title>Raport Cyberbezpieczeństwa — 2026-12-26</title>
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -118,7 +118,7 @@
   <div class="container">
     <div class="hero">
       <h2>🛡️ Raport Cyberbezpieczeństwa</h2>
-      <p class="sub">Dane z RSS i API | 2026-12-24</p>
+      <p class="sub">Dane z RSS i API | 2026-12-26</p>
 
       <div class="controls">
         <label class="chip"><input type="checkbox" id="filterHigh" checked> High</label>
@@ -138,8 +138,8 @@
       <div class="stats">
         <div class="card"><div class="kpi-num"><a href="#incidents">46</a></div><div class="kpi-label">Incydenty</div></div>
         <div class="card"><div class="kpi-num"><a href="#threats">7</a></div><div class="kpi-label">Zagrożenia</div></div>
-        <div class="card"><div class="kpi-num"><a href="#vulnerabilities">322</a></div><div class="kpi-label">Luki</div></div>
-        <div class="card"><div class="kpi-num"><a href="#top">375</a></div><div class="kpi-label">Łącznie</div></div>
+        <div class="card"><div class="kpi-num"><a href="#vulnerabilities">323</a></div><div class="kpi-label">Luki</div></div>
+        <div class="card"><div class="kpi-num"><a href="#top">376</a></div><div class="kpi-label">Łącznie</div></div>
       </div>
     </div>
 
@@ -409,7 +409,7 @@ Along similar lines, Sysdig recently published a blog on JADEPUFFER, which it as
     <div class="divider"></div>
 
     <div class="section" id="vulnerabilities">
-      <h3>🔓 Wykryte Luki (322)</h3>
+      <h3>🔓 Wykryte Luki (323)</h3>
       <div class="news-grid" data-grid="vulnerabilities">
 <div class="card news-item vulnerability" data-sev="low" data-date="2026-12-22" data-cvss="-1.0">
   <div class="news-title">XSS golfing with AI</div>
@@ -429,179 +429,185 @@ Along similar lines, Sysdig recently published a blog on JADEPUFFER, which it as
   <div class="news-summary">We trust wireless keyboards implicitly as “dumb” hardware, but they’re a lot smarter (and more vulnerable) than we think. At the 2026 Off By One conference, I presented a fully remote attack chain against a mass-market wireless mechanical keyboard, taking an attacker in radio range to passive keystr...</div>
   <a href="https://spaceraccoon.dev/from-rgb-to-rce-wireless-keyboard/" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-18" data-cvss="-1.0">
-  <div class="news-title">Concurrency in the Linux IP stack using RSS and IP fragmentation</div>
-  <div class="news-meta">
-    <span class="badge">Project Zero</span>
-    <span>2026-12-18 08:00</span>
-  </div>
-  <div class="news-summary">The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to c...</div>
-  <a href="https://projectzero.google/2026/12/linux-ip-concurrency.html" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-18" data-cvss="-1.0">
-  <div class="news-title">Apple macOS SMB2 CREATE response parsing type confusion vulnerability</div>
-  <div class="news-meta">
-    <span class="badge">Talos Reports</span>
-    <span>2026-12-18 00:00</span>
-  </div>
-  <div class="news-summary"></div>
-  <a href="https://talosintelligence.com/vulnerability_reports/TALOS-2026-2450" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-18" data-cvss="-1.0">
-  <div class="news-title">Apple macOS SMB filesystem readdir attribute packing out-of-bounds write vulnerability</div>
-  <div class="news-meta">
-    <span class="badge">Talos Reports</span>
-    <span>2026-12-18 00:00</span>
-  </div>
-  <div class="news-summary"></div>
-  <a href="https://talosintelligence.com/vulnerability_reports/TALOS-2026-2515" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-18" data-cvss="-1.0">
-  <div class="news-title">Apple Safari JavaScriptCore Yarr JIT Unicode out-of-bounds write vulnerability</div>
-  <div class="news-meta">
-    <span class="badge">Talos Reports</span>
-    <span>2026-12-18 00:00</span>
-  </div>
-  <div class="news-summary"></div>
-  <a href="https://talosintelligence.com/vulnerability_reports/TALOS-2026-2508" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-18" data-cvss="-1.0">
-  <div class="news-title">Apple macOS ramrod arbitrary argv[0] execution vulnerability</div>
-  <div class="news-meta">
-    <span class="badge">Talos Reports</span>
-    <span>2026-12-18 00:00</span>
-  </div>
-  <div class="news-summary"></div>
-  <a href="https://talosintelligence.com/vulnerability_reports/TALOS-2024-2010" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-17" data-cvss="-1.0">
-  <div class="news-title">What damage can you do with response header injection?</div>
-  <div class="news-meta">
-    <span class="badge">Portswigger</span>
-    <span>2026-12-17 13:56</span>
-  </div>
-  <div class="news-summary">A response header injection is often written off as a low-impact bug. In this post I'll show how a single injected header can silently exfiltrate secrets, poison the browser cache, fix sessions, plant</div>
-  <a href="https://portswigger.net/research/response-header-injection" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-17" data-cvss="-1.0">
-  <div class="news-title">Microsoft InstallService Checkpoint File Out-of-Bounds Read Vulnerability</div>
-  <div class="news-meta">
-    <span class="badge">Talos Reports</span>
-    <span>2026-12-17 00:00</span>
-  </div>
-  <div class="news-summary"></div>
-  <a href="https://talosintelligence.com/vulnerability_reports/TALOS-2026-2513" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-17" data-cvss="-1.0">
-  <div class="news-title">Windows Workstation Service EncodedPassword Information Disclosure Vulnerability</div>
-  <div class="news-meta">
-    <span class="badge">Talos Reports</span>
-    <span>2026-12-17 00:00</span>
-  </div>
-  <div class="news-summary"></div>
-  <a href="https://talosintelligence.com/vulnerability_reports/TALOS-2026-2561" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
-</div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-17" data-cvss="7.8">
-  <div class="news-title">CVE-2023-54428 - HIGH (7.8)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-20" data-cvss="3.5">
+  <div class="news-title">CVE-2025-15704 - LOW (3.5)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-17</span>
+    <span>2026-12-20</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2023-54428 | CVSS: 7.8 | Severity: HIGH</div>
-  <div class="news-summary">Graphviz before 16.1.1 contains a use-after-free vulnerability in flat_reorder in lib/dotgen/mincross.c that installs an incomplete rank order when clustered flat edges constrain nodes. Attackers can supply a crafted DOT graph with weighted flat edges inside clusters, causing makeflatedge to read fr...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2023-54428" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2025-15704 | CVSS: 3.5 | Severity: LOW</div>
+  <div class="news-summary">The Countdown Timer & CountUp, Sales Countdown for WooCommerce WordPress plugin before 3.1.0 does not sanitise and escape some of its widget settings, which could allow high privilege users such as administrators to perform Stored Cross-Site Scripting attacks even when the unfiltered_html capability...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-15704" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-17" data-cvss="-1.0">
-  <div class="news-title">CVE-2024-8928 - N/A (N/A)</div>
+<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-20" data-cvss="8.1">
+  <div class="news-title">CVE-2026-100742 - HIGH (8.1)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-17</span>
+    <span>2026-12-20</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2024-8928 | CVSS: N/A | Severity: N/A</div>
-  <div class="news-summary">Temporary files left behind by aborted requests can fill the disk.
-
-PHP stores uploaded files and buffered request bodies in temporary files before the script starts. The CGI, FPM and LiteSpeed SAPIs skip request shutdown when request startup fails, for example when parsing a multipart request excee...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2024-8928" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-100742 | CVSS: 8.1 | Severity: HIGH</div>
+  <div class="news-summary">The miniOrange OTP Login, Verification and SMS Notifications WordPress plugin before 5.5.8 does not require any password or one-time-code verification on one of its passwordless login flows, allowing unauthenticated attackers to log in as any user, including administrators, by supplying only a valid...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-100742" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-17" data-cvss="5.5">
-  <div class="news-title">CVE-2025-71482 - MEDIUM (5.5)</div>
+<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-20" data-cvss="8.7">
+  <div class="news-title">CVE-2026-102575 - HIGH (8.7)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-17</span>
+    <span>2026-12-20</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2025-71482 | CVSS: 5.5 | Severity: MEDIUM</div>
-  <div class="news-summary">Graphviz before 14.1.3 contains an uncontrolled recursion vulnerability in the dfs_cutval function in lib/common/ns.c that walks the network simplex spanning tree without depth limits. Attackers can supply a crafted DOT graph with large minlen edge attributes producing a deep spanning tree to exhaus...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-71482" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-102575 | CVSS: 8.7 | Severity: HIGH</div>
+  <div class="news-summary">IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2 could allow a remote authenticated attacker to execute arbitrary SQL commands due to improper neutralization of special elements used in ...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-102575" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-17" data-cvss="7.8">
-  <div class="news-title">CVE-2025-71483 - HIGH (7.8)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-20" data-cvss="-1.0">
+  <div class="news-title">CVE-2026-103477 - N/A (N/A)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-17</span>
+    <span>2026-12-20</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2025-71483 | CVSS: 7.8 | Severity: HIGH</div>
-  <div class="news-summary">Graphviz before 14.1.3 contains a heap-based out-of-bounds write vulnerability in agstrcanon_bytes that allows attackers to overrun a buffer by one byte by omitting space for the terminating NUL. Attackers can supply a crafted DOT graph with an empty HTML-like attribute value written back in DOT for...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-71483" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-103477 | CVSS: N/A | Severity: N/A</div>
+  <div class="news-summary">Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-103477" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-17" data-cvss="7.8">
-  <div class="news-title">CVE-2025-71484 - HIGH (7.8)</div>
+<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-20" data-cvss="6.5">
+  <div class="news-title">CVE-2026-103759 - MEDIUM (6.5)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-17</span>
+    <span>2026-12-20</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2025-71484 | CVSS: 7.8 | Severity: HIGH</div>
-  <div class="news-summary">Graphviz through 16.1.3 contains a heap-based out-of-bounds write vulnerability in the TB_balance function in lib/common/ns.c that lets attackers corrupt heap memory via conflicting rank constraints. Attackers can supply a crafted DOT graph where a rank=min or rank=source subgraph shares a node with...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-71484" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-103759 | CVSS: 6.5 | Severity: MEDIUM</div>
+  <div class="news-summary">FreeRDP from 3.32.0 before 3.34.0 contains an unbounded channel reassembly vulnerability in ChannelPduTracker for SHOW_PROTOCOL channels like cliprdr, rdpdr, and rail. Authenticated clients can send fragmented messages with FIRST but no LAST flag, causing the server to retain every byte until sessio...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-103759" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-17" data-cvss="6.1">
-  <div class="news-title">CVE-2025-71485 - MEDIUM (6.1)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-20" data-cvss="3.6">
+  <div class="news-title">CVE-2026-105082 - LOW (3.6)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-17</span>
+    <span>2026-12-20</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2025-71485 | CVSS: 6.1 | Severity: MEDIUM</div>
-  <div class="news-summary">Graphviz before 16.1.2 contains a heap-based out-of-bounds read vulnerability in the reallyroutespline function in lib/pathplan/route.c that uses an unchecked maxi split index. Attackers can supply a crafted DOT graph with an extreme fontsize attribute to read inps[-1] and inps[-2], crashing dot or ...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-71485" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-105082 | CVSS: 3.6 | Severity: LOW</div>
+  <div class="news-summary">FreeRDP from 2.0.0 before 3.34.0 contains a 32-bit integer overflow in remdesk_send_ctl_authenticate_pdu() that wraps the PDU allocation size. A malicious Remote Assistance server with a crafted .msrcIncident file can shrink the heap buffer and write attacker-controlled ticket data, corrupting the h...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105082" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-17" data-cvss="6.1">
-  <div class="news-title">CVE-2025-71486 - MEDIUM (6.1)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-20" data-cvss="3.3">
+  <div class="news-title">CVE-2026-105136 - LOW (3.3)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-17</span>
+    <span>2026-12-20</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2025-71486 | CVSS: 6.1 | Severity: MEDIUM</div>
-  <div class="news-summary">Graphviz before 16.1.1 contains a heap-based out-of-bounds read vulnerability in the checkpath function in lib/common/routespl.c that indexes boxes[boxn - 1] after removing all degenerate routing boxes. Attackers can supply a crafted DOT graph with extreme fontsize or node height attributes to crash...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-71486" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-105136 | CVSS: 3.3 | Severity: LOW</div>
+  <div class="news-summary">FreeRDP before 3.34.0 contains an integer overflow in the cliprdr FILECONTENTS_RESPONSE length computation that leads to a heap buffer overflow. A malicious RDP server can send a FILECONTENTS_REQUEST with a large cbRequested value, wrapping the allocation size and writing roughly 4 GiB past the buff...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105136" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-17" data-cvss="7.8">
-  <div class="news-title">CVE-2025-71488 - HIGH (7.8)</div>
+<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-20" data-cvss="6.8">
+  <div class="news-title">CVE-2026-105200 - MEDIUM (6.8)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-17</span>
+    <span>2026-12-20</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2025-71488 | CVSS: 7.8 | Severity: HIGH</div>
-  <div class="news-summary">Graphviz before 16.1.1 contains a use-after-free vulnerability in the flat_edges function of lib/dotgen/flat.c that allows attackers to access freed heap memory through inconsistent rank creation. Attackers can supply a crafted DOT graph with a labeled flat edge between rank-0 nodes in a rank=same s...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-71488" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-105200 | CVSS: 6.8 | Severity: MEDIUM</div>
+  <div class="news-summary">The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce WordPress plugin before 2.0.0 does not sanitise or escape a department field submitted through one of its HR REST API routes before storing it and later outputting it on an administrative screen, allowing users with a ERP: Complete H...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105200" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-17" data-cvss="5.5">
-  <div class="news-title">CVE-2025-71489 - MEDIUM (5.5)</div>
+<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-20" data-cvss="6.8">
+  <div class="news-title">CVE-2026-105201 - MEDIUM (6.8)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-17</span>
+    <span>2026-12-20</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2025-71489 | CVSS: 5.5 | Severity: MEDIUM</div>
-  <div class="news-summary">Graphviz before 16.1.3 contains a NULL pointer dereference vulnerability in the flat_edges function in lib/dotgen/flat.c that assumes the rank-0 node array is NULL-terminated. Attackers can supply a crafted DOT graph combining clusters, subgraphs and nslimit1=0 to crash dot or libgvc-based applicati...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-71489" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-105201 | CVSS: 6.8 | Severity: MEDIUM</div>
+  <div class="news-summary">The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce WordPress plugin before 2.0.0 does not sanitise or escape a transaction field submitted through its accounting REST API before storing it and rendering it back in the accounting views, allowing users with the ERP: Complete HR, Accoun...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105201" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
-<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-17" data-cvss="7.8">
-  <div class="news-title">CVE-2025-71490 - HIGH (7.8)</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-20" data-cvss="2.7">
+  <div class="news-title">CVE-2026-105202 - LOW (2.7)</div>
   <div class="news-meta">
     <span class="badge">NVD (NIST)</span>
-    <span>2026-12-17</span>
+    <span>2026-12-20</span>
   </div>
-  <div class="cve-info">CVE ID: CVE-2025-71490 | CVSS: 7.8 | Severity: HIGH</div>
-  <div class="news-summary">Graphviz before 14.1.4 contains a use-after-free vulnerability in dot_position in lib/dotgen/position.c that ignores dot_concentrate failures and continues positioning with inconsistent rank lists. Attackers can supply a crafted DOT graph with concentrate=true and clusters to dereference freed point...</div>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-71490" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+  <div class="cve-info">CVE ID: CVE-2026-105202 | CVSS: 2.7 | Severity: LOW</div>
+  <div class="news-summary">The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce WordPress plugin before 2.0.0 does not perform capability or ownership checks before returning employee HR records, allowing any authenticated user holding its low-privilege staff role to read other employees' salary history and pers...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105202" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-20" data-cvss="7.1">
+  <div class="news-title">CVE-2026-105393 - HIGH (7.1)</div>
+  <div class="news-meta">
+    <span class="badge">NVD (NIST)</span>
+    <span>2026-12-20</span>
+  </div>
+  <div class="cve-info">CVE ID: CVE-2026-105393 | CVSS: 7.1 | Severity: HIGH</div>
+  <div class="news-summary">The Asset CleanUp: Page Speed Booster WordPress plugin before 1.4.0.7 does not escape a user-supplied asset handle before reflecting it into an admin-bar menu that is rendered as raw HTML, allowing unauthenticated attackers to run arbitrary web scripts in the session of a high privilege user, such a...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105393" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-20" data-cvss="3.7">
+  <div class="news-title">CVE-2026-105395 - LOW (3.7)</div>
+  <div class="news-meta">
+    <span class="badge">NVD (NIST)</span>
+    <span>2026-12-20</span>
+  </div>
+  <div class="cve-info">CVE ID: CVE-2026-105395 | CVSS: 3.7 | Severity: LOW</div>
+  <div class="news-summary">The Asset CleanUp: Page Speed Booster WordPress plugin before 1.4.0.7 does not prevent user-submitted content from containing an internal marker string that it later searches for and strips from the whole rendered page, allowing unauthenticated users to remove legitimate page content for all visitor...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105395" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-20" data-cvss="7.2">
+  <div class="news-title">CVE-2026-105462 - HIGH (7.2)</div>
+  <div class="news-meta">
+    <span class="badge">NVD (NIST)</span>
+    <span>2026-12-20</span>
+  </div>
+  <div class="cve-info">CVE ID: CVE-2026-105462 | CVSS: 7.2 | Severity: HIGH</div>
+  <div class="news-summary">IBM Sterling File Gateway 6.2.1.0 through 6.2.1.2_1 and 6.2.2.0 through 6.2.2.2, and IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.2_1 and 6.2.2.0 through 6.2.2.2 are vulnerable to persistent cross-site scripting.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105462" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="low" data-date="2026-12-20" data-cvss="2.7">
+  <div class="news-title">CVE-2026-106467 - LOW (2.7)</div>
+  <div class="news-meta">
+    <span class="badge">NVD (NIST)</span>
+    <span>2026-12-20</span>
+  </div>
+  <div class="cve-info">CVE ID: CVE-2026-106467 | CVSS: 2.7 | Severity: LOW</div>
+  <div class="news-summary">The Code Snippets WordPress plugin before 4.2.0 does not check whether the author of a post is allowed to manage snippets before rendering a snippet's source code through its shortcodes, allowing users with a role as low as Contributor to read the code of any snippet, including inactive ones and, on...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-106467" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-20" data-cvss="8.1">
+  <div class="news-title">CVE-2026-107236 - HIGH (8.1)</div>
+  <div class="news-meta">
+    <span class="badge">NVD (NIST)</span>
+    <span>2026-12-20</span>
+  </div>
+  <div class="cve-info">CVE ID: CVE-2026-107236 | CVSS: 8.1 | Severity: HIGH</div>
+  <div class="news-summary">The Backup and Staging by WP Time Capsule WordPress plugin before 1.22.30 does not prevent unauthenticated access to a restore helper it copies into the web root during a restore, and it builds a PHP configuration file from unsanitised request input which it then includes, allowing unauthenticated a...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107236" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-20" data-cvss="8.8">
+  <div class="news-title">CVE-2026-107374 - HIGH (8.8)</div>
+  <div class="news-meta">
+    <span class="badge">NVD (NIST)</span>
+    <span>2026-12-20</span>
+  </div>
+  <div class="cve-info">CVE ID: CVE-2026-107374 | CVSS: 8.8 | Severity: HIGH</div>
+  <div class="news-summary">IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote authenticated attacker to read and write arbitrary files due to improper limitation of a pathname to a restricted directory.</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107374" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="high" data-date="2026-12-20" data-cvss="7.5">
+  <div class="news-title">CVE-2026-107499 - HIGH (7.5)</div>
+  <div class="news-meta">
+    <span class="badge">NVD (NIST)</span>
+    <span>2026-12-20</span>
+  </div>
+  <div class="cve-info">CVE ID: CVE-2026-107499 | CVSS: 7.5 | Severity: HIGH</div>
+  <div class="news-summary">The Drag and Drop Multiple File Upload for Contact Form 7 WordPress plugin before 1.4.2 does not adequately restrict the file types that can be uploaded through one of its upload modes, relying on an incomplete blacklist of file extensions, which makes it possible for unauthenticated attackers to up...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107499" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
+</div>
+<div class="card news-item vulnerability" data-sev="medium" data-date="2026-12-20" data-cvss="4.4">
+  <div class="news-title">CVE-2026-107741 - MEDIUM (4.4)</div>
+  <div class="news-meta">
+    <span class="badge">NVD (NIST)</span>
+    <span>2026-12-20</span>
+  </div>
+  <div class="cve-info">CVE ID: CVE-2026-107741 | CVSS: 4.4 | Severity: MEDIUM</div>
+  <div class="news-summary">The Search & Replace WordPress plugin before 3.2.5 does not verify the origin of the database backup files it serves for download and names them identically for every site of a multisite network, allowing an administrator of one subsite to download another site's database backup, including the passw...</div>
+  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107741" class="news-link" target="_blank" rel="noopener">Czytaj więcej →</a>
 </div>
       </div>
       <a href="#top" class="back-top">⬆ Powrót na górę</a>
@@ -609,7 +615,7 @@ PHP stores uploaded files and buffered request bodies in temporary files before 
 
     <div class="footer">
       <div><strong>Źródła:</strong> RSS + API (NVD, opcjonalnie: VirusTotal, Shodan, AlienVault OTX)</div>
-      <div>Raport wygenerowano: 2026-12-24 08:02:32</div>
+      <div>Raport wygenerowano: 2026-12-26 08:02:31</div>
     </div>
   </div>
 
